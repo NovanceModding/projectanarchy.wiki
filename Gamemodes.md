@@ -14,10 +14,10 @@ Project Anarchy includes:
 - SkyWars - /sw join
 
 ## 🧨 Chaos Events
-- TNT Wars
-- Apocalypse Survival
 - Parkour Races
-- Void Rising Events
+
+## 🏗 Building and Creative Freedom
+- Parkour Creator - /parkour
 
 ## Coming soon
 - BedWars
@@ -27,3 +27,6 @@ Project Anarchy includes:
 - Private Worlds
 - Murder Mystery
 - Private World Challenges
+- TNT Wars
+- Void Rising Events
+- Apocalypse Survival
